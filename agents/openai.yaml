@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deep Dive Pages"
+  short_description: "Generate publishable static research pages"
+  brand_color: "#1F5B52"
+  default_prompt: "Use $deep-dive-page-skill to turn my notes into a publishable static HTML deep-dive page."
